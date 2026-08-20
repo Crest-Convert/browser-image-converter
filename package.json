@@ -1,0 +1,57 @@
+{
+  "name": "crestconvert",
+  "version": "0.1.0",
+  "description": "Private browser-side image conversion with HEIC, batch processing and ZIP output.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Crest Convert",
+  "homepage": "https://crestconvert.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Crest-Convert/browser-image-converter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Crest-Convert/browser-image-converter/issues"
+  },
+  "keywords": [
+    "heic",
+    "heif",
+    "image-converter",
+    "webp",
+    "browser",
+    "privacy",
+    "client-side"
+  ],
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "vite build && tsc --emitDeclarationOnly",
+    "typecheck": "tsc --noEmit",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "libheif-js": "^1.19.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^6.4.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
